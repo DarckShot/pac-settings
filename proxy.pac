@@ -1,6 +1,26 @@
 function FindProxyForURL(url, host) {
     host = host.toLowerCase();
 
+    // Yandex services — DIRECT
+    if (
+        host === "yandex.ru" ||
+        dnsDomainIs(host, ".yandex.ru") ||
+        host === "yandex.net" ||
+        dnsDomainIs(host, ".yandex.net") ||
+        host === "yandex.com" ||
+        dnsDomainIs(host, ".yandex.com") ||
+        host === "yastatic.net" ||
+        dnsDomainIs(host, ".yastatic.net") ||
+        host === "yastat.net" ||
+        dnsDomainIs(host, ".yastat.net") ||
+        host === "yandex.st" ||
+        dnsDomainIs(host, ".yandex.st") ||
+        host === "ya.ru" ||
+        dnsDomainIs(host, ".ya.ru")
+    ) {
+        return "DIRECT";
+    }
+
     // Локальная сеть и российские доменные зоны
     if (
         isPlainHostName(host) ||
