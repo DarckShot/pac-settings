@@ -50,6 +50,13 @@ function FindProxyForURL(url, host) {
         "yandex.com",
         "yastatic.net",
 
+        // РЖД
+        "rzd.ru",
+        "rzd-bonus.ru",
+
+        // Авито
+        "avito.ru",
+
         // ВКонтакте
         "vk.com",
         "vk.ru",
